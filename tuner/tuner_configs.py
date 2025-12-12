@@ -147,9 +147,9 @@ AUTODMP_BAD_RATIO = 10
 # Base PPA: HPWL, RSMT, Congestion, Density
 AUTODMP_BASE_PPA = {
     "FPGA_example1": {
-        "hpwl": 2.5e5,
+        "hpwl": 1.1e4,
         "density": 0.60,  #待定
-        "runtime": 300,
+        "runtime": 420,
     },
     "FPGA_example2": {
         "hpwl": 1.37e9,
